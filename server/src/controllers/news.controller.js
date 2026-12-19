@@ -15,6 +15,7 @@ const uploadNews = asyncHandler(async (req, res) => {
     let user;
     if (role === "farmer") {
         user = await Farmer.findById(_id);
+        console.log("Users: ",user);
     } else if (role === "supplier") {
         user = await Supplier.findById(_id);
     }
